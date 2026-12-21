@@ -9,7 +9,6 @@ measured statement (a z-score), never an eyeball.
 I built this to learn the probability that quant screens actually
 test — expectation, Bayes, random walks, martingale intuition, and
 risk-neutral pricing — by implementing each idea and verifying it
-numerically. [LEARN.md](LEARN.md) explains the mathematics behind
 every module from scratch, including likely interview questions with
 model answers.
 
@@ -80,7 +79,6 @@ tests/              pytest suite; simulations use fixed seeds and
 scripts/run_all.py  prints the results table above
 scripts/make_plots.py  generates figures/
 figures/            committed plots
-LEARN.md            the probability, explained from scratch,
                     plus interview Q&A
 ```
 
