@@ -6,11 +6,8 @@ simulation that is checked against it. Every simulation reports a
 standard error, so "the simulation agrees with the theory" is always a
 measured statement (a z-score), never an eyeball.
 
-I built this to learn the probability that quant screens actually
-test — expectation, Bayes, random walks, martingale intuition, and
-risk-neutral pricing — by implementing each idea and verifying it
-every module from scratch, including likely interview questions with
-model answers.
+I built this to learn probability by implementing each idea
+from scratch and verifying it against the exact answer.
 
 ## Results (seed 42, reproducible via `scripts/run_all.py`)
 
@@ -79,7 +76,6 @@ tests/              pytest suite; simulations use fixed seeds and
 scripts/run_all.py  prints the results table above
 scripts/make_plots.py  generates figures/
 figures/            committed plots
-                    plus interview Q&A
 ```
 
 ## Testing approach
