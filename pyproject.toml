@@ -1,0 +1,9 @@
+[project]
+name = "monte-carlo-quant-lab"
+version = "0.1.0"
+description = "Monte Carlo simulations of classic quant-interview probability problems, each verified against its analytic answer."
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "matplotlib>=3.6"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
